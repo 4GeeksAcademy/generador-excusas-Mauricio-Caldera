@@ -1,5 +1,24 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: rgb(67, 213, 14);
+}
+
+main{
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    font-size: 65px;
+    padding: 10px;
+    font-family: 'Roboto', sans-serif;
+}
+p {
+    font-size: 45px;
+    font-family: 'Roboto', sans-serif;
 }
